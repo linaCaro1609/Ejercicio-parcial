@@ -1,0 +1,53 @@
+*{
+    font-family: verdana;
+}
+
+
+/*centra el contenido en la página y hace que el ancho sea el 80%.*/
+.containeruno{
+    width: 80%;
+    margin: auto;
+}
+/*el encabezado tendra el ancho de la pagina color negro*/
+header{
+    background-color:black;
+    width: 100%;
+    padding: 10px;
+}
+
+header a{
+    text-decoration: none;
+}
+.seccion_imagen img{
+    width: 100%;
+}
+.seccion_noticias{
+    padding: 20px;
+    text-align: justify;
+    list-style: 1.8;
+}
+main i{
+    color: rgb(247,117,96);
+}
+main{
+    background-color: #FAECDC;
+    padding: 20px;
+}
+footer{
+    background-color: black;
+    color:white;
+    padding: 20px;
+    text-decoration: none;
+}
+
+footer a{
+    text-decoration: none;
+}
+
+body {
+    background-color: pink; /* fondo para todas las páginas */
+}
+
+body.contenedoruno {
+    background-color: blue; /* fondo solo para las páginas que usen class="contenedoruno" */
+}
